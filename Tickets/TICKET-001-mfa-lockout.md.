@@ -1,0 +1,10 @@
+# TICKET-001: User Locked Out / Repeated MFA Prompts
+- **Category:** Identity & Access (Microsoft 365 / Entra ID)
+- **Priority:** P3 (Medium — single user blocked from email)
+- **First 3 Questions:**
+  1. Are you seeing an error code or "account locked" message?
+  2. Did you recently change your password or get a new phone?
+  3. Can you sign in on a browser incognito window, or does it fail everywhere?
+- **Triage & Checks:** Verify account enabled status, check recent sign-in/lockout cause, confirm licensing, check whether MFA device is registered/active.
+- **Resolution:** Clear stale session/tokens if applicable, reset/re-register MFA method after identity verification, confirm sign-in works in webmail and desktop client.
+- **Closing Note to User:** "I've re-verified your account and reset your MFA prompt loop. Please sign in once using your authenticator app and let me know if email and Teams stay connected."
